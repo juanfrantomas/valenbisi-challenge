@@ -1,0 +1,54 @@
+{
+  "universe": "The Matrix",
+  "created_at": "2026-03-12T09:00:00Z",
+  "agents": [
+    {
+      "persistent_name": "Oracle",
+      "role": "Lead & ML Architect",
+      "universe": "The Matrix",
+      "created_at": "2026-03-12T09:00:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "Neo",
+      "role": "Data Scientist",
+      "universe": "The Matrix",
+      "created_at": "2026-03-12T09:00:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "Morpheus",
+      "role": "Data Engineer",
+      "universe": "The Matrix",
+      "created_at": "2026-03-12T09:00:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "Trinity",
+      "role": "Validator",
+      "universe": "The Matrix",
+      "created_at": "2026-03-12T09:00:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "Scribe",
+      "role": "Session Logger",
+      "universe": "exempt",
+      "created_at": "2026-03-12T09:00:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "Ralph",
+      "role": "Work Monitor",
+      "universe": "exempt",
+      "created_at": "2026-03-12T09:00:00Z",
+      "legacy_named": false,
+      "status": "active"
+    }
+  ]
+}
